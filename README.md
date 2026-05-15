@@ -1,11 +1,3 @@
-<!--
-  ┌────────────────────────────────────────────────────────────────────┐
-  │  This file should be placed in a NEW repo named exactly `jilan111` │
-  │  (same as your username). GitHub auto-renders it on your profile.  │
-  │  Create it via: github.com/new  →  Repository name: jilan111       │
-  └────────────────────────────────────────────────────────────────────┘
--->
-
 <div align="center">
 
 <!-- Animated header — replace `Jilan%20Hamed` if you prefer a different display name -->
